@@ -2,7 +2,8 @@
 
 
 # 1. Получение API
-Для подключения к онлайн-биржам используется библиотека [Retrofit](http://square.github.io/retrofit/). Разобраться в её работе можно на примере кода ``` 
+Для подключения к онлайн-биржам используется библиотека [Retrofit](http://square.github.io/retrofit/). Разобраться в её работе можно на примере кода 
+``` 
 retrofit = new Retrofit.Builder()
                                 .baseUrl("https://bittrex.com") //Базовая часть адреса
                                 .addConverterFactory(GsonConverterFactory.create()) //Конвертер, необходимый для преобразования JSON'а в объекты
